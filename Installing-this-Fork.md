@@ -4,7 +4,7 @@ To have your PoB refer this fork when updating you will need to change 1 line in
 
 You have to manually change the line yourself by going to your C:\ProgramData\Path of Building folder if you used the original installer (.exe file) or if you installed the portable version (.zip file) go to the folder where you installed it. If you cannot see the "ProgramData" folder make sure you have [hidden items](https://imgur.com/yogzFuO) turned on under the view tab.
 
-Open the manifest.xml file [in notepad](https://imgur.com/q21yk9N) (right-click and open with notepad or any text editor) and search for the [line](https://imgur.com/uDNejCk) (should be near line 8)
+Open the manifest.xml file [in notepad](https://imgur.com/q21yk9N) (right-click and open with notepad or any text editor) and search for the [line](https://imgur.com/xj9JnRv) (should be near line 4)
 
 `<Source part="program" url="https://raw.githubusercontent.com/Openarl/PathOfBuilding/{branch}/"/>`
 
