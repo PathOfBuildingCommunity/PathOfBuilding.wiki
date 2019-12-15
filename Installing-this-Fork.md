@@ -6,11 +6,11 @@ You have to manually change the line yourself by going to your C:\ProgramData\Pa
 
 Open the manifest.xml file [in notepad](https://imgur.com/q21yk9N) (right-click and open with notepad or any text editor) and search for the [line](https://imgur.com/uDNejCk) (should be near line 8)
 
-`<Source url="https://raw.githubusercontent.com/Openarl/PathOfBuilding/{branch}/" part="program"/>`
+`<Source part="program" url="https://raw.githubusercontent.com/Openarl/PathOfBuilding/{branch}/"/>`
 
 and [change it to](https://imgur.com/iipBecY)
 
-`<Source url="https://raw.githubusercontent.com/LocalIdentity/PathOfBuilding/{branch}/" part="program"/>`
+`<Source part="program" url="https://raw.githubusercontent.com/LocalIdentity/PathOfBuilding/{branch}/"/>`
 
 Save the manifest.xml file and open Path of Building. It should automatically start looking for an update and downloading all of the files from my version.
 
