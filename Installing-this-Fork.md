@@ -20,7 +20,7 @@ If you manifest file looks similar to [this](https://imgur.com/xj9JnRv). Search 
 
 and change it to
 
-`<Source part="program" url="https://raw.githubusercontent.com/LocalIdentity/PathOfBuilding/{branch}/"/>`
+`<Source part="program" url="https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding/{branch}/"/>`
 
 ### Layout 2:
 If you manifest file looks similar to [this](https://imgur.com/d3je7kP). Search for the line (should be near line 9)
@@ -29,7 +29,7 @@ If you manifest file looks similar to [this](https://imgur.com/d3je7kP). Search 
 
 and change it to
 
-`<Source url="https://raw.githubusercontent.com/LocalIdentity/PathOfBuilding/{branch}/" part="program"/>`
+`<Source url="https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding/{branch}/" part="program"/>`
 
 
 Save the manifest.xml file and open Path of Building. It should automatically start looking for an update and downloading all of the files from my version.
