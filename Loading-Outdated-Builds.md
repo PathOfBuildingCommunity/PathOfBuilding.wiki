@@ -19,3 +19,4 @@ Release 1.4.169.1 is the last release that fully supports builds created for gam
 * Delete the `first.run` file you find in your program folder. (Otherwise Path of Building performs a full update on its first launch.)
 * Run this standalone release of Path of Building from your program folder.
 * Load your build from an import code or copy it to the `Builds` folder in your program folder.
+* Make sure not to update this copy of Path of Building, accidentially or otherwise. Doing so will remove the capability to load outdated builds.
