@@ -15,11 +15,11 @@ This represents the raw value of the mod.  When it's used in the skills to map f
 ### Source
 This is where the mod comes from.  Often it will be automatically filled in, coming from a tree node, gem, or item.  If you do need to specify it for some reason, it's a string, and you can use "Tree:[nodeId]" as a special value to show a tree inset on hover.
 ### Mod Flags
-These are bitwise flags that say what the mod can apply to.  See a full list [here](../tree/master/src/Data/Global.lua) under `ModFlag`.  If you want to use several flags at once, make use of `bit.bor` and `bor` (ModParser.lua uses this alias) to combine them.
+These are bitwise flags that say what the mod can apply to.  See a full list [here](../tree/master/src/Data/Global.lua) under `ModFlag`.  If you want to use several flags at once, make use of `bit.bor` and `bor` (ModParser.lua uses this alias) to combine them.  When combined, all of the flags have to match.  If you only need one to match, use the "ModFlagOr" tag instead.
 ### Keyword Flags
-These function similarly to the mod flags, and use the `KeywordFlag` group in `Global.lua`.  These are based off of the flags on the gem itself?
+These function similarly to the mod flags, and use the `KeywordFlag` group in `Global.lua`.  These are usually based off of the flags on the gem itself. If you want to use several flags at once, make use of `bit.bor` and `bor` (ModParser.lua uses this alias) to combine them.  When combined, only one of the flags has to match.  If you need them all to match, use the "KeywordFlagAnd" tag instead. 
 ### Extra Tags
-Often a mod will only apply if the enemy is bleeding, if you have frenzy charges, or other conditions.  The syntax for that depends heavily on the first parameter, "type".  Some parameters, like `actor` or `neg` can be used on all of the types.  Below are different types and the other parameters they need to function.
+Often a mod will only apply under certain conditions, apply multiple times based on other stats, etc.  The syntax for that depends heavily on the first parameter, "type".  There can be an infinite number of these tags at the end of a mod, so multiple can apply at one time.  Some parameters, like `actor` or `neg` can be used on all of the types.  Below are different types and the other parameters they need to function.
 
 * Condition: Used for conditions on the player that need to be in place before the mod applies (e.g. CritRecently, Shocked, etc.)
     * var: Contains the name of the condition
@@ -49,5 +49,15 @@ Often a mod will only apply if the enemy is bleeding, if you have frenzy charges
     * skillType: An enum value in Global.lua
 * SkillName: Similar to SkillType, but specifies the name of the skill, usually for enchantments
     * skillName: The English name of the skill (e.g. "Decoy Totem")
+* GlobalEffect: This is used largely for buffs and curses that affect actors even when it's not the main skill
+    * effectType: Can be "Buff", "Debuff", "Aura", "AuraDebuff", "Curse".  These apply to you, enemies, you + minions, enemies, and enemies, respectively
+    * effectName: String to specify where the global effect comes from
+    * effectEnemyCond: Specify a condition so this mod applies to the enemy when that condition is fulfilled
+    * effectStackVar: Multiplies the mod by this variable (usually another mod)
+    * modCond: Apply the mod when the actor has this condition
 * DistanceRamp: A rare type that is used on skills and effects that do different things at different distances from the character
     * ramp: Numbers to multiply the mod by at different distances.  e.g. `ramp = {{35,0},{70,1}}` means the mod does nothing at 35 units, but has its full value at 70 units.
+* ModFlagOr: Used when you only need one ModFlag to match, e.g. `["with axes or swords"] = { flags = ModFlag.Hit, tag = { type = "ModFlagOr", modFlags = bor(ModFlag.Axe, ModFlag.Sword) } },` needs `Hit`, but can either of the other two flags
+    * modFlags: Use `bor` as if you were adding ModFlags normally
+* KeywordFlagAnd: Used when you need all of the KeywordFlags to match
+    * keywordFlags: Use `bor` as if you were adding KeywordFlags normally
