@@ -3,7 +3,7 @@ This syntax is used all over the codebase, but there are two locations that hold
 The standard format of a mod looks like this: `mod(ModName, ModType, Value, modFlags, keywordFlags, extraTags)`
 
 ### ModName
-    Used as a key, so you can reference this mod elsewhere in PoB.  Can really be anything, but look around the codebase to find ones you need (e.g. "Damage", "Life", "PhysicalDamageGainAsLightning", etc)
+Used as a key, so you can reference this mod elsewhere in PoB.  Can really be anything, but look around the codebase to find ones you need (e.g. "Damage", "Life", "PhysicalDamageGainAsLightning", etc)
 ### ModType
 - "BASE": used for flat values that add to other base values (e.g. Flat added damage, flat life, flat evasion)
 - "INC": used for increased and reduced mods that stack additively.  Use a negative value to represent "reduced".
