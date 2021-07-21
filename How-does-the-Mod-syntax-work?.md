@@ -1,4 +1,4 @@
-This syntax is used all over the codebase, but there are two locations that hold the majority of them: [ModParser](src/Modules/ModParser.lua) and [Skill Stats](src/Data/SkillStatMap.lua).
+This syntax is used all over the codebase, but there are two locations that hold the majority of them: [ModParser](../tree/master/src/Modules/ModParser.lua) and [Skill Stats](src/Data/SkillStatMap.lua).
 
 The standard format of a mod looks like this: `mod(ModName, ModType, Value, source, modFlags, keywordFlags, extraTags)`  See the function declaration [here](src/Modules/ModTools.lua#L20-L46)
 
