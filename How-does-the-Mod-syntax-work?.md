@@ -1,6 +1,6 @@
 This syntax is used all over the codebase, but there are two locations that hold the majority of them: [ModParser](src/Modules/ModParser.lua) and [Skill Stats](src/Data/SkillStatMap.lua).
 
-The standard format of a mod looks like this: `mod(ModName, ModType, Value, modFlags, keywordFlags, extraTags)`
+The standard format of a mod looks like this: `mod(ModName, ModType, Value, source, modFlags, keywordFlags, extraTags)`  See the function declaration [here](src/Modules/ModTools.lua#L20-L46)
 
 ### ModName
 Used as a key, so you can reference this mod elsewhere in PoB.  Can really be anything, but look around the codebase to find ones you need (e.g. "Damage", "Life", "PhysicalDamageGainAsLightning", etc)
@@ -12,6 +12,8 @@ Used as a key, so you can reference this mod elsewhere in PoB.  Can really be an
 - "FLAG": used for conditions.  Value will be true/false when this type is used.
 ### Value
 This represents the raw value of the mod.  When it's used in the skills to map from the skill data, this will be `nil`, as it pulls the number from the gem based on the level.
+### Source
+This is where the mod comes from.  Often it will be automatically filled in, coming from a tree node, gem, or item.  If you do need to specify it for some reason, it's a string, and you can use "Tree:[nodeId]" as a special value to show a tree inset on hover.
 ### Mod Flags
 These are bitwise flags that say what the mod can apply to.  See a full list [here](src/Data/Global.lua) under `ModFlag`.  If you want to use several flags at once, make use of `bit.bor` and `bor` (ModParser.lua uses this alias) to combine them.
 ### Keyword Flags
