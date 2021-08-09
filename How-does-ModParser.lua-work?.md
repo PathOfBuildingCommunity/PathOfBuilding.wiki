@@ -1,6 +1,6 @@
 In this tutorial, we'll step through the logic in `ModParser.lua`.  This won't be comprehensive, since there are many patterns, and a lot of examples to work off of.  If you'd like to follow along, the code starts [here](https://github.com/PathOfBuildingCommunity/PathOfBuilding/blob/master/src/Modules/ModParser.lua#L3453).  Having a good understanding of [Lua patterns](https://www.lua.org/pil/20.2.html) will also be invaluable here (If you know regex, patterns will be similar, but less powerful and a different syntax).
 
-## Special Mods ##
+## Special Mods
 
 These are mods that don't conform to a standard mod format for one reason or another.
 ### Jewels ###
