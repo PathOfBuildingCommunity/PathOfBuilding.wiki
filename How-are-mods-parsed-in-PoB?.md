@@ -1,16 +1,16 @@
-In this tutorial, we'll step through the logic in `ModParser.lua`.  This won't be comprehensive, since there are many patterns, and a lot of examples to work off of.  If you'd like to follow along, the code starts [here](https://github.com/PathOfBuildingCommunity/PathOfBuilding/blob/master/src/Modules/ModParser.lua#L3453).  Having a good understanding of [Lua patterns](https://www.lua.org/pil/20.2.html) will also be invaluable here (If you know regex, patterns will be similar, but less powerful and a different syntax).
+In this tutorial, we'll step through the logic in `ModParser.lua`.  This module takes care of parsing mods from any item, passive node, or pantheon in the game.  This won't be comprehensive, since there are many patterns, and a lot of examples to work off of.  If you'd like to follow along, the code starts [here](https://github.com/PathOfBuildingCommunity/PathOfBuilding/blob/master/src/Modules/ModParser.lua#L3453).  Having a good understanding of [Lua patterns](https://www.lua.org/pil/20.2.html) will also be invaluable here (If you know regex, patterns will be similar, but less powerful and a different syntax).
 
 ### Special Mods
 
-These are mods that don't conform to a standard mod format for one reason or another.
+The first step in the process is to take care of any special mods that don't conform to the standard mod format (shown later).  A good portion of these are jewels with a radius, but the rest and majority of them are mods with a format unlike any other, so it isn't worth modifying the generic mod parsing code to accommodate them.  Adding mods to this list is actually a last resort, as compared to adding a missing flag (part of a mod line, shown later), but is commonly done still, due to the variety of wordings GGG uses.
 #### Jewels
-Any of these jewel mods can use a customized function if needed:
+Jewels with a radius care about the nodes around them.  Since PoB doesn't know where these jewels will be placed when parsing the mod, a function is prepared for when the jewel has access to this information.  Any variable data are passed along much like other mods via pattern capture (i.e. anywhere you see `cap1`, `cap2`, etc.)  An example of this would be "With at least 40 Intelligence in Radius, Fireball has %+(%d+)%% chance to inflict scorch".  See [`CalcSetup.buildModListForNode()`](https://github.com/PathOfBuildingCommunity/PathOfBuilding/blob/master/src/Modules/CalcSetup.lua#L76) for the code that handles actually calling the function to modify any nodes.  There are several helper functions specific to each type of jewel, but they all boil down to this function (which can be used on its own, when necessary):
 - `function(node, out, data)`
   - `node`: The node that is being affected within the radius.  Can use things like `node.type` to determine notable or keystone, for example
   - `out`: Instance of `ModListClass`, used for altering or replacing the mod originally on the node
   - `data`: other data that might be relevant.  Mostly just used for preserving the source with `data.modSource`
 
-There are 4 categories of jewels that get parsed, each with a common function or two that gets applied to them:
+There are 4 categories of jewels that have a helper function:
 - Jewels that modify nodes in their radius (`jewelOtherFuncs`).  Uses customized functions for each jewel most of the time.
     - `getSimpleConv(srcList, dst, type, remove, factor)`
       - `srcList`: List of stats that will be affected in the radius
@@ -30,7 +30,7 @@ There are 4 categories of jewels that get parsed, each with a common function or
     - The rest of the parameters are covered in the [mod syntax](https://github.com/PathOfBuildingCommunity/PathOfBuilding/wiki/How-does-the-Mod-syntax-work%3F)
 - Cluster jewels, which parse simply what mods to add to their nodes and which notables to add as well.
 ### Other special mods - `specialModList`
-This is the largest list of `ModParser` and it's a catch-all for mods that can't be parsed otherwise for some reason.  If the mod has a component captured via Lua pattern, a function can be used to capture the number(s) or other captured text.  E.g. `["lose ([%d%.]+) mana per second"] = function(num) return { mod("ManaDegen", "BASE", num) } end,`
+This is the largest list of `ModParser` and it's a catch-all for mods that can't be parsed otherwise, as they have a different format than other mods.  If the mod has a component captured via Lua pattern, a function can be used to capture the number(s) or other captured text.  E.g. `["lose ([%d%.]+) mana per second"] = function(num) return { mod("ManaDegen", "BASE", num) } end,`
 
 Otherwise everything in this list can be done using the standard [mod syntax](https://github.com/PathOfBuildingCommunity/PathOfBuilding/wiki/How-does-the-Mod-syntax-work%3F)
 
@@ -66,9 +66,13 @@ Our example is fairly simple, as some mod forms will slightly alter mod names an
 
 ## Important notes and tips ##
 
-`ModParser.lua` is actually not where mods really come from.  When you refresh the dev mode version of PoB with `Ctrl` + `F5`, `ModParser.lua` runs and regenerates `ModCache.lua`, which stores the actual parsed version of the mod.  If you hold left alt while hovering over a mod, you can see how it gets parsed: ![Parsed Mod](https://i.imgur.com/ArVupKs.png)
+- `ModParser.lua` is actually not where most mods really come from.  When you refresh the dev mode version of PoB with `Ctrl` + `F5`, `ModParser.lua` runs and regenerates `ModCache.lua`, which stores the actual parsed version of the mod.  `ModParser.lua` only gets used if the mod doesn't already exist somewhere when loading PoB (passive tree, unique list, or rare item list).  If you hold left alt while hovering over a mod, you can see how it gets parsed: ![Parsed Mod](https://i.imgur.com/ArVupKs.png)
 
-If you're missing something, you can also see what is unable to be parsed: ![Unparsed Mods](https://i.imgur.com/RiIH0u4.png)
+  If you're missing something, you can also see what is unable to be parsed: ![Unparsed Mods](https://i.imgur.com/RiIH0u4.png)
+
+- When adding a mod, see if you can add a new flag, or mod tag, before adding it to `specialModList`.  It makes the code much cleaner overall.
+
+- When a mod changes, keep in mind backwards compatibility.  Since mods in most builds contain just the raw mod text, and are not tied to the underlying mod from GGG's data, we need to keep old mod wordings intact so those keep working on older builds.  This is especially true for mods that have gone legacy (i.e. can still exist in game)
 
 ### Miscellaneous
 
