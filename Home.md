@@ -1,1 +1,1 @@
-Welcome to the PathOfBuilding wiki!
+Welcome to the Path of Building wiki!  Looking for tutorials on how to get started?  Check out the list in [CONTRIBUTING.md](https://github.com/PathOfBuildingCommunity/PathOfBuilding/blob/dev/CONTRIBUTING.md#path-of-building-development-tutorials)!
