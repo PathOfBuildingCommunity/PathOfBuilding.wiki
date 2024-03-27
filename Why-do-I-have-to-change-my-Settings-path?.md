@@ -4,7 +4,7 @@ Path of Building does not handle Unicode strings (most characters that appear ou
 
 ## Why is this happening now?  It worked fine before!
 
-Unfortunately when PoB switched from a 32-bit application to a 64-bit one and it lost some of the functionality Windows provided "for free" in translating a Unicode path correctly on the back end.  We're working on a fix for Unicode in general, but this workaround was a faster fix to stop PoB from hard crashing for people
+Unfortunately when PoB switched from a 32-bit application to a 64-bit one it lost some of the functionality Windows provided "for free" in translating a Unicode path correctly on the back end.  We're working on a fix for Unicode in general, but this workaround was a faster fix to stop PoB from hard crashing for people on startup.
 
 ## Is there a way I don't have to specify a path every time?
 
