@@ -43,6 +43,8 @@
 `C:\Users\<YourUsername>\OneDrive\Documents\Path of Building\settings.xml`  
 `C:\Users\<YourUsername>\OneDrive\Documents\Path of Building\Builds`  
 
+## Resource images
+
 ### OneDrive icons
 
 | <img width="314" height="51" alt="511626504-3172c169-4f73-47e8-8790-c8cd8466cecd" src="https://github.com/user-attachments/assets/e160d9fb-642f-4952-81d6-d0df4b8b23ca" /> |  
