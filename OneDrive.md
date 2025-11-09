@@ -19,11 +19,11 @@
 
 ### Examples of errors caused by this issue
 
-| <img width="765" height="331" alt="511616079-cb772bef-a1d3-4be2-8366-e39f8ea08059" src="https://github.com/user-attachments/assets/3699c0ac-3e10-4146-8e83-97b5aefa83f8" /> |  
+| <img width="680" height="260" alt="image" src="https://github.com/user-attachments/assets/7548ac7c-3c51-4c0f-aab7-77966372eabd" /> |  
 |:--|  
 | *Build directory* |  
 
-| <img width="976" height="204" alt="511617649-81de9e50-e2e9-4eeb-a67a-2b1025dabc45" src="https://github.com/user-attachments/assets/74cd544f-7805-46e7-ba71-aa305f22440e" /> |  
+| <img width="938" height="169" alt="image" src="https://github.com/user-attachments/assets/26e7322b-bb95-44b6-a732-ebbdffe16b5a" /> |  
 |:--|  
 | *Settings file* |  
 
@@ -61,18 +61,23 @@
 |:--:|:--:|
 | *Paused* | *Full, locked, or frozen* |  
 
-### "Metered Network" popup
+### Popups / dialogue boxes
 
-<img width="359" height="174" alt="511620613-514b1868-754b-4037-b68a-26a6ed2a38b7" src="https://github.com/user-attachments/assets/6cd635e9-c3c3-4e93-b03e-788bf64d0df3" />
+| <img width="359" height="174" alt="511620613-514b1868-754b-4037-b68a-26a6ed2a38b7" src="https://github.com/user-attachments/assets/6cd635e9-c3c3-4e93-b03e-788bf64d0df3" /> |
+|:--| 
+| *"Metered Network" popup* |
 
-### Tray menu while paused
 
-<img width="356" height="126" alt="511621885-4617b179-374d-42ef-b27b-0a2c51ce7e6d" src="https://github.com/user-attachments/assets/4e054212-93a2-4f89-bf15-462fb516ea6b" />  
+| <img width="356" height="126" alt="511621885-4617b179-374d-42ef-b27b-0a2c51ce7e6d" src="https://github.com/user-attachments/assets/4e054212-93a2-4f89-bf15-462fb516ea6b" /> |
+|:--| 
+| *Tray menu while paused* |
 
-### Opening an offline file in notepad while paused
 
-<img width="414" height="134" alt="image" src="https://github.com/user-attachments/assets/2bbcde56-0cbd-4312-9195-74ae73c480b8" />
+| <img width="414" height="134" alt="image" src="https://github.com/user-attachments/assets/2bbcde56-0cbd-4312-9195-74ae73c480b8" /> |
+|:--| 
+| *Opening an offline file in notepad while paused* |
 
-### Right-click menu
 
-<img width="258" height="481" alt="511625705-ee48c07c-a8ad-43ce-ac5d-35256c9952a7" src="https://github.com/user-attachments/assets/b02e0167-a513-422e-8e26-130cc13b2642" />  
+| <img width="258" height="481" alt="511625705-ee48c07c-a8ad-43ce-ac5d-35256c9952a7" src="https://github.com/user-attachments/assets/b02e0167-a513-422e-8e26-130cc13b2642" /> |
+|:--| 
+| *Right-click menu* |
