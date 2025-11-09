@@ -53,13 +53,13 @@
 |:--|  
 | *File/folder ONLY available while OneDrive is running and unpaused* |  
 
-| <img width="32" height="32" alt="511648911-54e1defa-d66f-4b8c-ae42-f39d365fa760" src="https://github.com/user-attachments/assets/464abf74-1432-4797-b9b2-22c55437fdd4" /> | <img width="32" height="32" alt="511648945-5f5631d1-78c1-46eb-8752-11638452f7ea" src="https://github.com/user-attachments/assets/9e9c081b-5e31-45a0-bf8e-4e64767c94c9" /> |  
-|:--:|:--:|
-| *Paused* | *Full, locked, or frozen* |  
-
 | <img width="490" height="59" alt="511628211-ef6dae65-5a86-41ef-9b66-27fb1aed8f30" src="https://github.com/user-attachments/assets/138f08eb-ba67-4be6-8234-8c846696b9aa" /> |  
 |:--|  
 | *File/folder is always available* |  
+
+| <img width="32" height="32" alt="511648911-54e1defa-d66f-4b8c-ae42-f39d365fa760" src="https://github.com/user-attachments/assets/464abf74-1432-4797-b9b2-22c55437fdd4" /> | <img width="32" height="32" alt="511648945-5f5631d1-78c1-46eb-8752-11638452f7ea" src="https://github.com/user-attachments/assets/9e9c081b-5e31-45a0-bf8e-4e64767c94c9" /> |  
+|:--:|:--:|
+| *Paused* | *Full, locked, or frozen* |  
 
 ### "Metered Network" popup
 
@@ -68,6 +68,10 @@
 ### Tray menu while paused
 
 <img width="356" height="126" alt="511621885-4617b179-374d-42ef-b27b-0a2c51ce7e6d" src="https://github.com/user-attachments/assets/4e054212-93a2-4f89-bf15-462fb516ea6b" />  
+
+### Opening an offline file in notepad while paused
+
+<img width="414" height="134" alt="image" src="https://github.com/user-attachments/assets/2bbcde56-0cbd-4312-9195-74ae73c480b8" />
 
 ### Right-click menu
 
