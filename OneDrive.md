@@ -1,19 +1,25 @@
+## Issue
 
+* Files required by PoB were moved to the cloud, and OneDrive was subsequently closed or paused.
+* These files are in the `Documents\Path of Building\` folder, and the `Builds` folder which by default is also in that location.
 
-#### Problem
+### Solution
 
-* OneDrive has been paused/closed after files PoB relies on have been moved to the cloud.
+* Start/unpause OneDrive and sign in.
 
-#### Solution
+### Prevention
 
-* Start/unpause OneDrive.
+* When using PoB ensure OneDrive is running, unpaused, and signed-in.  
 
-#### Prevention
+Alternatively, you can make the `Path of Building` folder available offline:
 
-1. Start/unpause OneDrive
+1. Start/unpause OneDrive and sign in
 1. Open your `Documents` folder in File Explorer
 1. Right-click on the `Path of Building` folder
-1. Click on "Always keep on this device"
+1. Click on "Always keep on this device".  If this option doesn't appear OneDrive isn't running.
+
+**Note:** If you later select "Free up space" on `Documents\Path of Building\` or `Documents`, this setting will be removed.
+
 
 ## Reference
 
