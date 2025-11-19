@@ -10,7 +10,7 @@
 * Ensure OneDrive is running, signed-in, and not paused.
 * Verify that the files and folders are available by checking the File Explorer icons.
 
-Example of availability icons:
+Examples of availability icons:
 
 | <img width="490" height="59" alt="511628211-ef6dae65-5a86-41ef-9b66-27fb1aed8f30" src="https://github.com/user-attachments/assets/138f08eb-ba67-4be6-8234-8c846696b9aa" /> |  
 |:--|  
