@@ -1,22 +1,38 @@
 ## Issue
 
-* Files required by PoB were moved to the cloud, and OneDrive was subsequently closed or paused.
-* These files are in the `Documents\Path of Building\` folder, and the `Builds` folder which by default is also in that location.
+* Files that are "Available when online" cannot be read if OneDrive is not running, not signed-in, or is paused.
+* PoB must be able to read the following files:
+  * `Documents\Path of Building\Settings.xml` 
+  * `Documents\Path of Building\Builds\*.xml` (or wherever the user has set in PoB's options)
 
-### Solution
+## Solution
 
-* Start/unpause OneDrive and sign in.
+* Ensure OneDrive is running, signed-in, and not paused.
+* Verify that the files and folders are available by checking the File Explorer icons.
 
-### Prevention
+Example of availability icons:
 
-* When using PoB ensure OneDrive is running, unpaused, and signed-in.  
+| <img width="490" height="59" alt="511628211-ef6dae65-5a86-41ef-9b66-27fb1aed8f30" src="https://github.com/user-attachments/assets/138f08eb-ba67-4be6-8234-8c846696b9aa" /> |  
+|:--|  
+| *File/folder is always available* |  
 
-Alternatively, you can make the `Path of Building` folder available offline:
+| <img width="464" height="59" alt="511622754-d6a5370b-b05a-4138-ad23-cb70417d515d" src="https://github.com/user-attachments/assets/35440a5b-c89c-4eb0-87a8-e77b30413ab6" /> |  
+|:--|  
+| *File/folder ONLY available while OneDrive is running, signed-in, and not paused* |  
 
-1. Start/unpause OneDrive and sign in
-1. Open your `Documents` folder in File Explorer
-1. Right-click on the `Path of Building` folder
-1. Click on "Always keep on this device".  If this option doesn't appear OneDrive isn't running.
+| <img width="314" height="51" alt="511626504-3172c169-4f73-47e8-8790-c8cd8466cecd" src="https://github.com/user-attachments/assets/e160d9fb-642f-4952-81d6-d0df4b8b23ca" /> |  
+|:--|  
+| *File/folder is unavailable!* |  
+
+## Prevention
+
+* When using PoB ensure OneDrive is running, unpaused, and signed-in.  This will ensure that the files are readable in all circumstances.  
+* Additionally, you can make the `Path of Building` folder and its contents available regardless of OneDrive's status by following these steps:
+
+ 1. Start/unpause OneDrive and sign in
+ 2. Open your `Documents` folder in File Explorer
+ 3. Right-click on the `Path of Building` folder
+ 4. Click on "Always keep on this device".  (If this option doesn't appear OneDrive isn't running.)
 
 **Note:** If you later select "Free up space" on `Documents\Path of Building\` or `Documents`, this setting will be removed.
 
@@ -52,18 +68,6 @@ Alternatively, you can make the `Path of Building` folder available offline:
 ## Resource images
 
 ### OneDrive icons
-
-| <img width="314" height="51" alt="511626504-3172c169-4f73-47e8-8790-c8cd8466cecd" src="https://github.com/user-attachments/assets/e160d9fb-642f-4952-81d6-d0df4b8b23ca" /> |  
-|:--|  
-| *File/folder is unavailable* |  
-
-| <img width="464" height="59" alt="511622754-d6a5370b-b05a-4138-ad23-cb70417d515d" src="https://github.com/user-attachments/assets/35440a5b-c89c-4eb0-87a8-e77b30413ab6" /> |  
-|:--|  
-| *File/folder ONLY available while OneDrive is running and unpaused* |  
-
-| <img width="490" height="59" alt="511628211-ef6dae65-5a86-41ef-9b66-27fb1aed8f30" src="https://github.com/user-attachments/assets/138f08eb-ba67-4be6-8234-8c846696b9aa" /> |  
-|:--|  
-| *File/folder is always available* |  
 
 | <img width="32" height="32" alt="511648911-54e1defa-d66f-4b8c-ae42-f39d365fa760" src="https://github.com/user-attachments/assets/464abf74-1432-4797-b9b2-22c55437fdd4" /> | <img width="32" height="32" alt="511648945-5f5631d1-78c1-46eb-8752-11638452f7ea" src="https://github.com/user-attachments/assets/9e9c081b-5e31-45a0-bf8e-4e64767c94c9" /> |  
 |:--:|:--:|
