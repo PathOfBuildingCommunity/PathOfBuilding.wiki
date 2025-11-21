@@ -1,16 +1,16 @@
 ## Availability icons
 
-| <img width="490" height="59" alt="511628211-ef6dae65-5a86-41ef-9b66-27fb1aed8f30" src="https://github.com/user-attachments/assets/138f08eb-ba67-4be6-8234-8c846696b9aa" /> |  
+| <img width="393" height="80" alt="image" src="https://github.com/user-attachments/assets/ee9c6fc5-b9b5-49f8-9bea-18e2f07c3554" /> |  
 |:--|  
-| *File/folder is always available* |  
+| ✔️ *File is always available* |  
 
-| <img width="464" height="59" alt="511622754-d6a5370b-b05a-4138-ad23-cb70417d515d" src="https://github.com/user-attachments/assets/35440a5b-c89c-4eb0-87a8-e77b30413ab6" /> |  
+| <img width="383" height="58" alt="image" src="https://github.com/user-attachments/assets/5d88ebda-d9e7-4703-9496-60db6f939ae9" /> |  
 |:--|  
-| *File/folder ONLY available while OneDrive is running, signed-in, and not paused* |  
+| ⚠️ *File is ONLY available while OneDrive is running, signed-in, and not paused* |  
 
-| <img width="314" height="51" alt="511626504-3172c169-4f73-47e8-8790-c8cd8466cecd" src="https://github.com/user-attachments/assets/e160d9fb-642f-4952-81d6-d0df4b8b23ca" /> |  
+| <img width="384" height="58" alt="image" src="https://github.com/user-attachments/assets/74d74f9c-06c4-44a9-8106-fa8cd9f9ed15" /> |  
 |:--|  
-| *File/folder is unavailable!* |  
+| ⚠️ *File may not be available, possible OneDrive problem* |  
 
 ## Prevention
 
