@@ -1,16 +1,4 @@
-## Issue
-
-* Files that are "Available when online" cannot be read if OneDrive is not running, not signed-in, or is paused.
-* PoB must be able to read the following files:
-  * `Documents\Path of Building\Settings.xml` 
-  * `Documents\Path of Building\Builds\*.xml` (or wherever the user has set in PoB's options)
-
-## Solution
-
-* Ensure OneDrive is running, signed-in, and not paused.
-* Verify that the files and folders are available by checking the File Explorer icons.
-
-Examples of availability icons:
+## Availability icons
 
 | <img width="490" height="59" alt="511628211-ef6dae65-5a86-41ef-9b66-27fb1aed8f30" src="https://github.com/user-attachments/assets/138f08eb-ba67-4be6-8234-8c846696b9aa" /> |  
 |:--|  
@@ -37,17 +25,9 @@ Examples of availability icons:
 **Note:** If you later select "Free up space" on `Documents\Path of Building\` or `Documents`, this setting will be removed.
 
 
-## Reference
+***
 
-### Examples of errors caused by this issue
-
-| <img width="680" height="260" alt="image" src="https://github.com/user-attachments/assets/7548ac7c-3c51-4c0f-aab7-77966372eabd" /> |  
-|:--|  
-| *Build directory* |  
-
-| <img width="938" height="169" alt="image" src="https://github.com/user-attachments/assets/26e7322b-bb95-44b6-a732-ebbdffe16b5a" /> |  
-|:--|  
-| *Settings file* |  
+## Developer Notes
 
 ### Steps to reproduce
 
