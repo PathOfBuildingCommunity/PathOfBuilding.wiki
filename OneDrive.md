@@ -1,17 +1,3 @@
-## Availability icons
-
-| <img width="393" height="80" alt="image" src="https://github.com/user-attachments/assets/ee9c6fc5-b9b5-49f8-9bea-18e2f07c3554" /> |  
-|:--|  
-| ✔️ *File is always available* |  
-
-| <img width="383" height="58" alt="image" src="https://github.com/user-attachments/assets/5d88ebda-d9e7-4703-9496-60db6f939ae9" /> |  
-|:--|  
-| ⚠️ *File is ONLY available while OneDrive is running, signed-in, and not paused* |  
-
-| <img width="384" height="58" alt="image" src="https://github.com/user-attachments/assets/74d74f9c-06c4-44a9-8106-fa8cd9f9ed15" /> |  
-|:--|  
-| ⚠️ *File may not be available, possible OneDrive problem* |  
-
 ## Prevention
 
 * When using PoB ensure OneDrive is running, unpaused, and signed-in.  This will ensure that the files are readable in all circumstances.  
