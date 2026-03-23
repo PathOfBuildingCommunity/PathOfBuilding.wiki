@@ -1,4 +1,3 @@
-## Constant OnFrame Errors
 
 If PoB constantly crashes and the following statements are true:
 
